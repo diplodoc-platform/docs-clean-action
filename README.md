@@ -30,7 +30,7 @@ jobs:
       - name: Clean
         uses: diplodoc-platform/docs-clean-action@v1
         with:
-          revision: "pr-${{ github.event.pull_request.number }}"
+          revision: "${{ github.event.pull_request.head.sha }}"
           project-name: ${{ secrets.DIPLODOC_PROJECT_NAME }}
           storage-bucket: ${{ secrets.DIPLODOC_STORAGE_BUCKET }}
           storage-endpoint: ${{ vars.DIPLODOC_STORAGE_ENDPOINT }}
